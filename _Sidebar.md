@@ -1,1 +1,0 @@
-[PDF](https://drive.google.com/file/d/10q64SaapALEc0W1tEG-qo6SKofi3Lehi/view?usp=sharing)
