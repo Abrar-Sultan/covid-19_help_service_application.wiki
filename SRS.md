@@ -226,9 +226,6 @@ Operating environment for the Covid-19 help service is as listed below:
 
 
 
-[SRS PDF](https://drive.google.com/file/d/1EYPLtJ82N7kk0DWAyqF_iAP86A1OXQiX/view?usp=sharing)
-
-
 
 
 
