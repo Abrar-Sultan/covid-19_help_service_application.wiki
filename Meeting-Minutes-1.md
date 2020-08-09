@@ -1,7 +1,7 @@
-Date/Location: 05-Aug-2020, Discord <br/>
-Attendees: Abrar Sultan Hud (AS), Kazi Anik Islam (A), Md.Shafayet Alam (MS), Md. Al – Amin (MA) <br/>
-Start Time: 8.00pm<br/>
-End Time: 9.10pm<br/>
+**Date/Location:** 05-Aug-2020, Discord <br/>
+**Attendees:** Abrar Sultan Hud (AS), Kazi Anik Islam (A), Md.Shafayet Alam (MS), Md. Al – Amin (MA) <br/>
+**Start Time:** 8.00pm<br/>
+**End Time:** 9.10pm<br/>
 
 Decisions
 =========
