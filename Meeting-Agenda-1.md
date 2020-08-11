@@ -1,16 +1,16 @@
 **Date/Location:** 05-Aug-2020, Discord <br/>
-**Information Updates/Reminders**
-**=============================**
+**Information Updates/Reminders**<br/>
+**=============================**<br/>
 * The next 6-8 weeks, we are going to work on a project.
-* Everyone should be able to use git, github wiki’s, Trello, Slack.
-**Decisions Needed**
-**================**
+* Everyone should be able to use git, github wiki’s, Trello, Slack.<br/>
+**Decisions Needed**<br/>
+**================**<br/>
 * Decision about the programming language that the team will use
 in the project.
 * Decision about the frameworks (for implementation purposes) that
-the team will use in the project.
-**General Items**
-**=============**
+the team will use in the project.<br/>
+**General Items**<br/>
+**=============**<br/>
 * Need a Trello board created for this project and team. Actions
 and other details will be posted there. Columns used need to be
 decided. Someone needs to create and invite other team members.
@@ -27,4 +27,4 @@ should come up with at-least 2 coding standards.
 * Allocate one/two team members to check documentation tool(s).
 They should come up with at-least 1/2 tools (with brief summary of
 the usage, advantages and disadvantages) for source code level
-documentation. (edited) 
+documentation.
