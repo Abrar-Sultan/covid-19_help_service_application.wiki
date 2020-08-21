@@ -1,81 +1,81 @@
 Use Case details
 
-Title: Check Symptoms online
-Actor: User
-Scenario:
-       1.User has to answer some questions in "YES/NO" format regarding Covid-19 symptoms.
-       2.If the symptoms matches Covid-19 symptoms the system will alert the user and will suggest to order Covid-19 test online.
+Title: Check Symptoms online<br/>
+Actor: User<br/>
+Scenario:<br/>
+       1.User has to answer some questions in "YES/NO" format regarding Covid-19 symptoms.<br/>
+       2.If the symptoms matches Covid-19 symptoms the system will alert the user and will suggest to order Covid-19 test online.<br/>
        3.If the symptoms doesn’t match, the system will notify the user that his/her symptoms doesn’t match with Covid-19 symptoms but if he/she has 
-         doubt then he/she can order Covid-19 test online at home .
+         doubt then he/she can order Covid-19 test online at home .<br/>
 
 
-Exception:
-       1.Too many server request is not controllable for the server.
-       2.Too much user at a same time can cause server traffic.
-       3.User Input error.
+Exception:<br/>
+       1.Too many server request is not controllable for the server.<br/>
+       2.Too much user at a same time can cause server traffic.<br/>
+       3.User Input error.<br/>
 
-Precondition:
-	1. Users can read and write English.
-        2. Users have devices that support internet service.
-        3. Users have internet connection.
-        4. Users are familiar with web browsing and can interact with website.
-Postcondition:
-        1.Successful: User can get the result of the symptoms check.
-        2.Unsuccessful: User can’t get the result and showing error message and ask for try again.
-        3.Exception : Stay in the same page if possible.
+Precondition:<br/>
+	1. Users can read and write English.<br/>
+        2. Users have devices that support internet service.<br/>
+        3. Users have internet connection.<br/>
+        4. Users are familiar with web browsing and can interact with website.<br/>
+Postcondition:<br/>
+        1.Successful: User can get the result of the symptoms check.<br/>
+        2.Unsuccessful: User can’t get the result and showing error message and ask for try again.<br/>
+        3.Exception : Stay in the same page if possible.<br/>
 
 
 
-Title:  Order Covid-19 test in home 
-Actor: User
-Scenario:
-      1.User has to put patients name, age, NID number/Passport number/Birth Certificate number, contact number, email id and house address.
-      2.User have to choose an available service provider for sample collection.
-      3.User have put date and time to fix an appointment.
-      4.User will get the test result as email and mobile text.
+Title:  Order Covid-19 test in home. <br/> 
+Actor: User<br/>
+Scenario:<br/>
+      1.User has to put patients name, age, NID number/Passport number/Birth Certificate number, contact number, email id and house address.<br/>
+      2.User have to choose an available service provider for sample collection.<br/>
+      3.User have put date and time to fix an appointment.<br/>
+      4.User will get the test result as email and mobile text.<br/>
       5.If the test result is positive the system will suggest the user to contact with doctor immediately and will show hospital suggestions 
-         with available bed for Covid-19 patient.
-      6.If the test result is negative the system will suggest the user to stay at home and maintain the health hygiene’s.
+         with available bed for Covid-19 patient.<br/>
+      6.If the test result is negative the system will suggest the user to stay at home and maintain the health hygiene’s.<br/>
 
-Exception:
-        1.Too many server request is not controllable for the server.
-        2.Too much user at a same time can cause server traffic.
-        3.User Input error.
+Exception:<br/>
+        1.Too many server request is not controllable for the server.<br/>
+        2.Too much user at a same time can cause server traffic.<br/>
+        3.User Input error.<br/>
 
-Precondition:
-	1. Users can read and write English.
-        2. Users have devices that support internet service.
-        3. Users have internet connection.
-        4. Users are familiar with web browsing and can interact with website.
-        5.User has register on the system.
-        6.User have to logged into the system for order test from home.
+Precondition:<br/>
+	1. Users can read and write English.<br/>
+        2. Users have devices that support internet service.<br/>
+        3. Users have internet connection.<br/>
+        4. Users are familiar with web browsing and can interact with website.<br/>
+        5.User has register on the system.<br/>
+        6.User have to logged into the system for order test from home.<br/>
 
-Postcondition:
-         1.Successful: User can order for test from home successfully.
+Postcondition:<br/>
+         1.Successful: User can order for test from home successfully.<br/>
          2.Unsuccessful: Due to server problem user can’t order for test from home. User can see an error message and system are asking for try 
-           again.
-         3.Exception : Stay in the same page if possible.
+           again.<br/>
+         3.Exception : Stay in the same page if possible.<br/>
 
 
 
-Title: Plasma Service
-Actor:  User
-Scenario:
-       1.User has to choose between donate or request option.
+Title: Plasma Service<br/>
+Actor:  User<br/>
+Scenario:<br/>
+       1.User has to choose between donate or request option.<br/>
        2.User has put his/her name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email id and location to 
-         request or donate plasma.
-       3.User can view plasma request list if he/she wants to donate.
-       4.User can search for plasma by blood group to check it’s available or not
-Exception:
-       1.Too many server request is not controllable for the server.
-       2.Too much user at a same time can cause server traffic.
-       3.User Input error.
+         request or donate plasma.<br/>
+       3.User can view plasma request list if he/she wants to donate.<br/>
+       4.User can search for plasma by blood group to check it’s available or not.<br/>
+Exception:<br/>
+       1.Too many server request is not controllable for the server.<br/>
+       2.Too much user at a same time can cause server traffic.<br/>
+       3.User Input error.<br/>
 
-Precondition:
+Precondition:<br/>
 	
-      1. Users have devices that support internet service.
-      2. Users have internet connection.
-      3. Users are familiar with web browsing and can interact with website.
+      1. Users have devices that support internet service.<br/>
+      2. Users have internet connection.<br/>
+      3. Users are familiar with web browsing and can interact with website.<br/>
       4.User has register on the system.
       5.User have to logged into the system for request or donate plasma.
 
