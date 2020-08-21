@@ -1,29 +1,29 @@
-Use Case details
+# Use Case details
 
-Title: Check Symptoms online<br/>
-Actor: User<br/>
-Scenario:<br/>
-       1.User has to answer some questions in "YES/NO" format regarding Covid-19 symptoms.<br/>
-       2.If the symptoms matches Covid-19 symptoms the system will alert the user and will suggest to order Covid-19 test online.<br/>
-       3.If the symptoms doesn’t match, the system will notify the user that his/her symptoms doesn’t match with Covid-19 symptoms but if he/she has 
-         doubt then he/she can order Covid-19 test online at home .<br/>
+### Title: Check Symptoms online
+**Actor:** User <br/>
+**Scenario:** 
+1. User has to answer some questions in "YES/NO" format regarding Covid-19 symptoms.
+1. If the symptoms matches Covid-19 symptoms the system will alert the user and will suggest to order Covid-19 test online.
+1. If the symptoms doesn’t match, the system will notify the user that his/her symptoms doesn’t match with Covid-19 symptoms but if he/she has            
+doubt then he/she can order Covid-19 test online at home.
 
 
-Exception:<br/>
-       1.Too many server request is not controllable for the server.<br/>
-       2.Too much user at a same time can cause server traffic.<br/>
-       3.User Input error.<br/>
+**Exception:**
+1. Too many server request is not controllable for the server.
+1. Too much user at a same time can cause server traffic.
+1. User Input error.
 
-Precondition:<br/>
-	1. Users can read and write English.<br/>
-        2. Users have devices that support internet service.<br/>
-        3. Users have internet connection.<br/>
-        4. Users are familiar with web browsing and can interact with website.<br/>
-Postcondition:<br/>
-        1.Successful: User can get the result of the symptoms check.<br/>
-        2.Unsuccessful: User can’t get the result and showing error message and ask for try again.<br/>
-        3.Exception : Stay in the same page if possible.<br/>
+**Precondition:**
+1. Users can read and write English.
+1. Users have devices that support internet service.
+1. Users have internet connection.
+1. Users are familiar with web browsing and can interact with website.
 
+**Post condition:**
+1. Successful: User can get the result of the symptoms check.
+1. Unsuccessful: User can’t get the result and showing error message and ask for try again.
+1. Exception : Stay in the same page if possible.
 
 
 Title:  Order Covid-19 test in home. <br/> 
