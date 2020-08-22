@@ -137,6 +137,7 @@ Operating environment for the Covid-19 help service is as listed below:
 #### Confirmation
 * User has to choose between donate or request option.
 * User has put his/her name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email id and location to request or donate plasma.
+* User can remove previous donation/receive request.
 * User can view plasma request list if he/she wants to donate.
 * User can search for plasma by blood group to check it’s available or not.
 4. **As a user** <br/>
