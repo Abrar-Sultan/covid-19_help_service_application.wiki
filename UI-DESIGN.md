@@ -20,6 +20,8 @@ Order Covid-19 Test in Home:
 Reserve ICU and  Hospital Bed:
 <img src="https://i.ibb.co/5xDwmvq/20200822-135851-1.jpg" alt="20200822-135851-1" border="0">
 
-
+UI design of Blog & Consult With Doctor:
+<img src="https://i.ibb.co/gvNTfrS/Blog.jpg" alt="Blog" border="0">
+<img src="https://i.ibb.co/4NCBsGC/Consult-With-Doctor.jpg" alt="Consult-With-Doctor" border="0">
 
 
