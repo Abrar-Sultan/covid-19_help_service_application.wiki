@@ -1,0 +1,1 @@
+[Coding Standards(Python).docx](https://github.com/Abrar-Sultan/covid-19_help_service_application/files/5116776/Coding.Standards.Python.docx)
