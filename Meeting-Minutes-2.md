@@ -16,19 +16,15 @@ Actions
 * Complete Use case details.
 * Complete UI draft for each function.
 
-
-Action
-	Allocated team member(s)	deadline
-Use case diagram 
-	AS, A	16/08/2020
-Use case details 
-	MS, MA	16/08/2020
-Create a Draft UI Design for  "Search Similar Medicine" Use Case	MS	16/08/2020
-Create a Draft UI Design for  "Check Covid-19 Symptoms Online" Use Case	MS	16/08/2020
-Create a Draft UI Design for  "Plasma Service" Use Case	AS	16/08/2020
-Create a Draft UI Design for  "Get Emergency Services" Use Case	AS	16/08/2020
-Create a Draft UI Design for  "Reserve Hospital Facilities" Use Case	A	16/08/2020
-Create a Draft UI Design for  "Order Covid-19 Test in Home" Use Case	A	16/08/2020
-Create a Draft UI Design for "Blog" Use Case	MA	16/08/2020
-Create a Draft UI Design for  "Consult Doctor" Use Case	MA	16/08/2020
-
+|           Action          |     Allocated team member(s)    |  deadline  |
+|:-------------------------:|:-------------------------------:|:----------:|
+| Use case diagram  | AS, A                          | 16/08/2020 |
+| Use case details        | MS, MA                           | 16/08/2020 |
+| Create a Draft UI Design for  "Search Similar Medicine" Use Case | MS                         | 16/08/2020 |
+| Create a Draft UI Design for  "Check Covid-19 Symptoms Online" Use Case     | MS                           | 16/08/2020 |
+| Create a Draft UI Design for  "Plasma Service" Use Case | AS                          | 16/08/2020 |
+| Create a Draft UI Design for  "Get Emergency Services" Use Case       | AS                          | 16/08/2020 |
+| Create a Draft UI Design for  "Reserve Hospital Facilities" Use Case | A                          | 16/08/2020 |
+| Create a Draft UI Design for  "Order Covid-19 Test in Home" Use Case        | A                           | 16/08/2020 |
+| Create a Draft UI Design for "Blog" Use Case | MA                          | 16/08/2020 |
+| Create a Draft UI Design for  "Consult Doctor" Use Case       | MA                           | 16/08/2020 |
