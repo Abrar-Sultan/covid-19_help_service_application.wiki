@@ -1,7 +1,8 @@
 
-Meeting Agenda
-Date/Location: 13-Aug-2020, Discord 
-Information Updates/Reminders 
+# Meeting Agenda
+#### Date/Location: 13-Aug-2020, Discord 
+
+ Information Updates/Reminders 
 ============================= 
 * The next 1 weeks, we are going to work on a used case diagram, use case details and UI draft.
 
