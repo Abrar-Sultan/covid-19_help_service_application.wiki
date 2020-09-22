@@ -23,7 +23,12 @@ def my_function():<br/>
  ….print("Hello from a function")<br/>
 
 ### Package and Module Names:
-Package or module name should in lower case and short. For multiple word variable the should in **“lower_case_with_underscores”**. <br/>
+Package or module name should in **Pascal Case**. <br/>
+
+#### Example:
+
+MyPackage <br/>
+
 
 ### Class Name:
  Class names should normally use the **Pascal Casing** convention.<br/>
