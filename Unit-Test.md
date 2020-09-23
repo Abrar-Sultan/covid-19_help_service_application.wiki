@@ -46,3 +46,8 @@ class TestStringMethods(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 ```
+
+## Usage
+* Import unittest
+* Test name must start with test_ 
+* From terminal run command: python file_name.py
